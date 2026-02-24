@@ -1,0 +1,8 @@
+Line 1: Java is powerful.
+Line 2: File handling is easy.
+Line 3: BufferedWriter improves performance.
+Line 4: Overwriting existing content.
+Line 5: End of file.
+
+Appended Line 1: This is additional content.
+Appended Line 2: Old data is preserved.
